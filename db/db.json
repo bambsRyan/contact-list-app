@@ -1,0 +1,247 @@
+{
+  "numberOfContacts": { "items": 22 },
+  "contacts": [
+    {
+      "id": "1",
+      "name": "Alice Johnsonss",
+      "email": "alice.johnson@example.com",
+      "address": "123 Maple Street",
+      "phone": "+1-555-123-4567",
+      "birthDate": "1995-04-12T00:00:00.000Z",
+      "age": 28,
+      "gender": "Female",
+      "favorite": true,
+      "birthday": "1995-04-12"
+    },
+    {
+      "id": "2",
+      "name": "Bob Smith",
+      "email": "bob.smith@example.com",
+      "address": "456 Oak Avenue",
+      "phone": "+1-555-987-6543",
+      "birthDate": "1988-11-30T00:00:00.000Z",
+      "age": 36,
+      "gender": "Male",
+      "favorite": false
+    },
+    {
+      "id": "3",
+      "name": "Charlie Lee",
+      "email": "charlie.lee@example.com",
+      "address": "",
+      "phone": "",
+      "birthDate": "2000-07-05T00:00:00.000Z",
+      "age": 23,
+      "gender": "Other",
+      "favorite": false
+    },
+    {
+      "id": "4",
+      "name": "Ethan Wright",
+      "email": "ethan.wright@example.com",
+      "address": "",
+      "phone": "+1-555-345-6789",
+      "birthDate": "1985-09-15T00:00:00.000Z",
+      "age": 38,
+      "gender": "Male",
+      "favorite": false
+    },
+    {
+      "id": "5",
+      "name": "Fiona Adams",
+      "email": "fiona.adams@example.com",
+      "address": "101 Cedar Lane",
+      "phone": "+1-555-456-7890",
+      "birthDate": "1997-06-18T00:00:00.000Z",
+      "age": 26,
+      "gender": "Female",
+      "favorite": false
+    },
+    {
+      "id": "6",
+      "name": "George Hall",
+      "email": "george.hall@example.com",
+      "address": "",
+      "phone": "",
+      "birthDate": "1990-12-22T00:00:00.000Z",
+      "age": 33,
+      "gender": "Male",
+      "favorite": true
+    },
+    {
+      "id": "7",
+      "name": "Diana King",
+      "email": "diana.king@example.com",
+      "address": "789 Pine Road",
+      "phone": "+1-555-234-5678",
+      "birthDate": "1992-01-20T00:00:00.000Z",
+      "age": 31,
+      "gender": "Female",
+      "favorite": true
+    },
+    {
+      "id": "8",
+      "name": "Hannah Scott",
+      "email": "hannah.scott@example.com",
+      "address": "202 Birch Street",
+      "phone": "+1-555-567-8901",
+      "birthDate": "1993-03-10T00:00:00.000Z",
+      "age": 30,
+      "gender": "Female",
+      "favorite": true
+    },
+    {
+      "id": "9",
+      "name": "Ian Baker",
+      "email": "ian.baker@example.com",
+      "address": "",
+      "phone": "+1-555-678-9012",
+      "birthDate": "1987-08-25T00:00:00.000Z",
+      "age": 36,
+      "gender": "Male",
+      "favorite": false
+    },
+    {
+      "id": "10",
+      "name": "Kevin Morris",
+      "email": "kevin.morris@example.com",
+      "address": "404 Pine Street",
+      "phone": "+1-555-789-0123",
+      "birthDate": "1991-10-07T00:00:00.000Z",
+      "age": 32,
+      "gender": "Male",
+      "favorite": false
+    },
+    {
+      "id": "11",
+      "name": "Julia Carter",
+      "email": "julia.carter@example.com",
+      "address": "303 Elm Road",
+      "phone": "",
+      "birthDate": "1999-02-14T00:00:00.000Z",
+      "age": 24,
+      "gender": "Female",
+      "favorite": true
+    },
+    {
+      "id": "12",
+      "name": "Laura Phillips",
+      "email": "laura.phillips@example.com",
+      "address": "",
+      "phone": "+1-555-890-1234",
+      "birthDate": "1996-05-23T00:00:00.000Z",
+      "age": 27,
+      "gender": "Female",
+      "favorite": false
+    },
+    {
+      "id": "13",
+      "name": "Michael Turner",
+      "email": "michael.turner@example.com",
+      "address": "505 Maple Avenue",
+      "phone": "",
+      "birthDate": "1989-07-30T00:00:00.000Z",
+      "age": 34,
+      "gender": "Male",
+      "favorite": true
+    },
+    {
+      "id": "14",
+      "name": "Nina Cooper",
+      "email": "nina.cooper@example.com",
+      "address": "606 Cedar Road",
+      "phone": "+1-555-901-2345",
+      "birthDate": "1998-11-11T00:00:00.000Z",
+      "age": 25,
+      "gender": "Female",
+      "favorite": true
+    },
+    {
+      "id": "15",
+      "name": "Oliver Reed",
+      "email": "oliver.reed@example.com",
+      "address": "",
+      "phone": "",
+      "birthDate": "1994-09-02T00:00:00.000Z",
+      "age": 29,
+      "gender": "Male",
+      "favorite": false
+    },
+    {
+      "id": "16",
+      "name": "Paula Brooks",
+      "email": "paula.brooks@example.com",
+      "address": "707 Birch Lane",
+      "phone": "+1-555-012-3456",
+      "birthDate": "1992-06-17T00:00:00.000Z",
+      "age": 31,
+      "gender": "Female",
+      "favorite": false
+    },
+    {
+      "id": "17",
+      "name": "Quentin Hughes",
+      "email": "quentin.hughes@example.com",
+      "address": "",
+      "phone": "+1-555-123-6789",
+      "birthDate": "1986-04-05T00:00:00.000Z",
+      "age": 37,
+      "gender": "Male",
+      "favorite": true
+    },
+    {
+      "id": "18",
+      "name": "Rachel Foster",
+      "email": "rachel.foster@example.com",
+      "address": "808 Elm Street",
+      "phone": "",
+      "birthDate": "1995-08-28T00:00:00.000Z",
+      "age": 28,
+      "gender": "Female",
+      "favorite": true
+    },
+    {
+      "id": "19",
+      "name": "Steven Barnes",
+      "email": "steven.barnes@example.com",
+      "address": "",
+      "phone": "+1-555-234-5678",
+      "birthDate": "1993-12-12T00:00:00.000Z",
+      "age": 30,
+      "gender": "Male",
+      "favorite": false
+    },
+    {
+      "id": "20",
+      "name": "Tina Watson",
+      "email": "tina.watson@example.com",
+      "address": "909 Pine Lane",
+      "phone": "+1-555-345-6789",
+      "birthDate": "2001-01-19T00:00:00.000Z",
+      "age": 23,
+      "gender": "Female",
+      "favorite": true
+    },
+    {
+      "id": "384b",
+      "name": "Ryan Kristoffer Rendon",
+      "email": "ryanmarayag1@gmail.com",
+      "phone": "09166997154",
+      "address": "217 MF Jhocson St., Sampaloc, Manila",
+      "birthday": "",
+      "age": null,
+      "gender": "Male",
+      "favorite": true
+    },
+    {
+      "id": "9833",
+      "name": "Ryan Kristoffer Rendon Marayags",
+      "email": "ryanmarayag1@gmail.com",
+      "phone": "09166997154",
+      "address": "217 MF Jhocson St., Sampaloc, Manila",
+      "birthday": "",
+      "age": null,
+      "gender": null
+    }
+  ]
+}

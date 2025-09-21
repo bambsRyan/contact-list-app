@@ -12,7 +12,7 @@ This project is a Nuxt.js application with a JSON Server backend for managing co
 1. **Clone the repository**
 
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/bambsRyan/contact-list-app.git
    cd contacts_project
    ```
 
